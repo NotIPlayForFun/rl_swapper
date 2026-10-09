@@ -1,4 +1,10 @@
-## Warning: still in beta (until soon...)
+## Warning: still in beta
+
+FOR A functionally MUCH IMPROVED version , use https://github.com/NotIPlayForFun/RL-Swapper/tree/full-backend-redesign.
+It contains
+-  bugfixes
+-  cleaner (and more stable) code
+-  more efficient swapping
 
 Since I originally created this on a whim using mostly copilot for my own use before deciding it's a project worth actually pursuing, 
 this current version, apart from having terrible code design, is rudamentary and also contains soon to be fixed known bugs, most notably:
